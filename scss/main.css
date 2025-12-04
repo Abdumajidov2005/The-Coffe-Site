@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: var(--familys);
+}
+
+ul {
+  list-style: none;
+}
+
+:root {
+  --familys: "Playfair Display", serif;
+}
+
+header {
+  background-image: url("../imgs/herobg.png");
+  background-size: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #f9c06a;
+  box-shadow: 0px 0px 10px rgba(249, 192, 106, 0.2196078431);
+  border: none;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #1e1e1e;
+  cursor: pointer;
+  font-family: var(--familys);
+  letter-spacing: 1px;
+}
+
+.modal {
+  position: fixed;
+  top: 0px;
+  width: 100%;
+  height: 100vh;
+  left: 0px;
+  background-color: red;
+  z-index: 99;
+  transform: scale(0);
+  transition: all 0.3s ease;
+}
+.modal .exit {
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  cursor: pointer;
+}
+.modal.active {
+  transform: scale(1);
+}
+
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 0px;
+}
+nav .container .links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+nav .container .links li {
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: 1px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+nav .container .links li:hover {
+  color: #f9c06a;
+}
+nav .container .links li::after {
+  position: absolute;
+  content: "";
+  bottom: -5px;
+  left: 0px;
+  width: 0px;
+  height: 2px;
+  background-color: #f9c06a;
+  transition: all 0.3s ease;
+}
+nav .container .links li:hover::after {
+  width: 100%;
+}
+nav .container .icons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+nav .container .icons .btn:nth-child(1) {
+  background-color: transparent;
+  color: white;
+}
+
+.hero .container {
+  padding-top: 75px;
+  padding-bottom: 100px;
+}
+.hero .container h2 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #ffffff;
+}
+.hero .container h1 {
+  font-size: 220px;
+  font-weight: 400;
+  color: #ffffff;
+  font-family: "Clicker Script", cursive;
+}
+.hero .container p {
+  width: 500px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 20px;
+  line-height: 34px;
+}
+
+.products .container {
+  padding: 100px 0px;
+}
+.products .container .products_content_first {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.products .container .products_content_first .content_infos {
+  width: 560px;
+}
+.products .container .products_content_first .content_infos h2 {
+  font-size: 50px;
+  font-weight: 700;
+  color: #603809;
+  margin-bottom: 20px;
+}
+.products .container .products_content_first .content_infos p {
+  font-size: 17px;
+  font-weight: 400;
+  color: #707070;
+  line-height: 34px;
+  margin-bottom: 40px;
+}
+.products .container .products_content_first .content_imgs {
+  width: 500px;
+  height: 500px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.products .container .products_content_first .content_imgs img {
+  width: 100%;
+  height: 100%;
+}/*# sourceMappingURL=main.css.map */
